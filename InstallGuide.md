@@ -4,21 +4,14 @@
 
 **2.** Install Morrowind GOTY.
 
-**3.** Install OpenMW 0.51 from [here](https://github.com/OpenMW/openmw/releases/tag/openmw-0.51.0).
+**3.** Install OpenMW 0.52 from [here](https://github.com/OpenMW/openmw/releases/tag/openmw-0.51.0), or the experimental performance fork from [here](https://www.nexusmods.com/morrowind/mods/61383).
 
-**4.** Download and overwrite these files into the OpenMW folder -
+**4.** Download and overwrite this file into the OpenMW 0.52 folder -
 
 ---
 
-* *[Debanded or Disabled Fog for OpenMW 0.48 and 0.49](https://www.nexusmods.com/morrowind/mods/53667?tab=files&file_id=1000055259) (install instructions inside the downloaded archive).  
-(Use 0.49 version's disabled fog).*  
-
-* *[Liam's Kitbashed PBR](https://www.nexusmods.com/morrowind/mods/59113?tab=files&file_id=1000064688)
- (copy the shaders folder from inside "0.51\Core PBR Shaders" to inside "OpenMW 0.51.0\resources"), if copied correctly it should ask to overwrite existing files, click yes.*  
-      
-* *[Liam's Rafael Water Edits](https://www.nexusmods.com/api/files/430496794289/download) (follow install instructions as given inside but ignore the missing water_data.glsl file as its included in the next step).*  
-
-* *[Edited Liam's Kitbashed PBR settings to use with NEMAS](https://www.nexusmods.com/morrowind/mods/58569?tab=files) (Paste it inside "OpenMW 0.51.0\resources" and overwrite).*
+* *[OpenMW PBR 0.52 Shader Replacements](https://www.nexusmods.com/morrowind/mods/59113?tab=files&file_id=1000064688)
+ (copy the two folders from the archive to inside "OpenMW 0.52.0\resources"), if copied correctly it should ask to overwrite existing files, click yes.*  
 
 ---
       
