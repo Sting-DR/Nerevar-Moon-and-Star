@@ -49,6 +49,7 @@ This is different from the cyan/green screen issue which is addressed below.
 | X | Toggle status bars lock for target while you're looking at them | Enemy Plate |
 | C | Command followers depending on what you are looking at | Follower Commands |
 | R | While hovering over an item in your inventory, equip/use it | Inventory Extender |
+| Alt | While hovering over an item to to compare it to your equipped item | Inventory Extender |
 | K | While hovering over an item in your inventory, mark it as junk | Loot n Dump - Mark as Junk and Autosell Items |
 | Z | Bring up the added new Journal | Questman - Modern Quest Journal |
 | K | While hovering over an item in the inventory, mark it as junk (makes it easier to sell later) | Loot n Dump - Mark as Junk and Autosell Items |
