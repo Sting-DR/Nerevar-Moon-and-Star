@@ -44,6 +44,7 @@ This is different from the cyan/green screen issue which is addressed below.
 |---|---|---|
 | Right-Click | Right click anywhere on screen while in a menu to immediately exit it | Click To Close Menu (CTCM) |
 | U | Toggle Photo Mode | Photo Mode for OpenMW |
+| Shift | Hold to sprint/walk fast | Slim Sprinting |
 | N | Undress or dress back up instantly, helpful for taking baths | Devilish Dress Undress Hotkey |
 | V | Equip any Light sources you have | LightHotkey |
 | X | Toggle status bars lock for target while you're looking at them | Enemy Plate |
@@ -52,7 +53,7 @@ This is different from the cyan/green screen issue which is addressed below.
 | Alt | While hovering over an item to to compare it to your equipped item | Inventory Extender |
 | K | While hovering over an item in your inventory, mark it as junk | Loot n Dump - Mark as Junk and Autosell Items |
 | Z | Bring up the added new Journal | Questman - Modern Quest Journal |
-| K | While hovering over an item in the inventory, mark it as junk (makes it easier to sell later) | Loot n Dump - Mark as Junk and Autosell Items |
+| F7 | Open notepad with pinnable notes | ToDoNotes |
 | G | While focusing on an item (not owned by other NPCs), move it around | Perfect Placement |
 | G | When facing a locked door, knock on it — if the owner is inside they will open it shortly | Devilish Knocking |
 | Shift + 1/2/3 | Switch the active quick-select hotbar | QuickSelect Ultimate |
