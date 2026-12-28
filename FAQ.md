@@ -45,12 +45,10 @@ This is different from the cyan/green screen issue which is addressed below.
 | U | Toggle Photo Mode | Photo Mode for OpenMW |
 | N | Undress or dress back up instantly, helpful for taking baths | Devilish Dress Undress Hotkey |
 | V | Equip any Light sources you have | LightHotkey |
-| Q | Toggle lock-on | Dynamic camera |
+| X | Toggle status bars lock for target while you're looking at them | Enemy Plate |
 | C | Command followers depending on what you are looking at | Follower Commands |
 | R | While hovering over an item in your inventory, equip/use it | Inventory Extender |
 | K | While hovering over an item in your inventory, mark it as junk | Loot n Dump - Mark as Junk and Autosell Items |
-| M | Bring up the Dynamic Map | Dynamic Map |
-| Y | Bring up the Character Stats window | Character Panel |
 | Z | Bring up the added new Journal | Questman - Modern Quest Journal |
 | K | While hovering over an item in the inventory, mark it as junk (makes it easier to sell later) | Loot n Dump - Mark as Junk and Autosell Items |
 | G | While focusing on an item (not owned by other NPCs), move it around | Perfect Placement |
@@ -71,36 +69,27 @@ This is different from the cyan/green screen issue which is addressed below.
 | Game Difficulty | Game Difficulty can be adjusted using the script settings in-game | Harder Better Faster Stronger (HBFS) |
 | Survival Mechanics | Several immersive survival mechanics added to the game. All of them can be disabled or tweaked using the script settings if needed in Sun's Dusk: Primary Needs | Sun's Dusk |
 | Faction Requirements | Faction Favored Skills and Attributes have been changed, check the mod-page to find the new joining requirements | Better Faction Favored Skills and Attributes |
-| Undead Damage | Damage to undead Creatures is affected by weapon type and is dictated by common sense (words of the author), check the mod-page for more information | Logical Damage to the Undead |
 | Summoned Creatures: Soul Trap | Summoned Creatures cannot be soul trapped | Friendlier Fire |
 | Summoned Creatures: Obedience | Summoned Creatures may act disobedient depending on enemy level | Disobedient Summons |
 | Hidden Traps | All traps are hidden initially, use related spells or try using a probe on a lock to have a chance of revealing the trap | Hidden Traps |
 | Lock Breaking | All locks are breakable by hitting them if you have enough strength | Brute Force |
 | Brighter Light Sources | Boosts player-held light radius, turned off by default. Can be turned on and adjusted in script settings | Held Light Boost |
 | NPC Behavior | Harsh weather will make wandering NPCs go to their homes / taverns or kind of disappear for the duration of the weather. | Lua NPC Schedule |
-| Charm Requires Subtlety | If you cast a Charm spell with the subtlety of a charging Kagouti, expect the NPC to hate you forever once it wears off | Sane Magic Overhaul |
 | Owned Books | NPCs no longer allow you to read owned books for free. Either befriend them (80 disposition), or sneak to read the book illegally | Shelf Control |
 | Item Ownership | When an NPC dies or disappears, they lose ownership of all previously owned items | Dead Mer Tell No Tales |
 | Night Curfew | Loitering around at night time in cities is prohibited, allowed only if you carry a light source with you | Night Patrol |
 | Vampirism & Helmets | Wearing Helmets will hide your vampirism from all NPCs | Hiding Vampirism Under Helmets |
 | Vampire Sun Protection | You can protect yourself from sun damage as a vampire by completely covering your body with clothing or armor | Protection From Sun Damage |
-| Necromancy Prohibition | Necromancy is prohibited in most cities. | Sane Magic Overhaul |
-| Daedra Summoning Damage | You take a portion of the damage dealt to each Daedra you summon. Higher Conjuration skill reduces this unblockable damage | Sane Magic Overhaul |
+| Necromancy and Daedra summoning Prohibition | Necromancy and summoning Daedra is prohibited in most cities. | Illegal Necromancy |
 
 ---
 ### Misaligned HUD / Transparent box on screen:  
 
 If you are playing with any resolution other than 1080p you'll likely come across some of the HUD elements spread out weirdly on your screen.  
 They can be easily adjusted through messing with the following script settings -  
-- HUD Weapon Charge (enable Better Bars compatibility)
+- OpenHUD Rerework
 - TimeHUD
-- LocationHUD
-- Buff Timers
-- Ammo Count HUD
-- Nearby Doors
 - Sun's Dusk: UI (can be dragged around when the game is paused)
 - Best Friends Forever: HUD (follower HUD that only appears when you have a companion in your party)
-
-**Buff Timers** is also what causes the large transparent box on screen when starting a new game sometimes, toggle off the *Size and Positioning mode* in its script settings to remove that.
 
  ---
