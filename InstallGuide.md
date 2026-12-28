@@ -4,7 +4,7 @@
 
 **2.** Install Morrowind GOTY.
 
-**3.** Install OpenMW 0.52 from [here](https://github.com/OpenMW/openmw/releases/tag/openmw-0.51.0), or the experimental performance fork from [here](https://www.nexusmods.com/morrowind/mods/61383).
+**3.** Install OpenMW 0.52 from [here](https://github.com/OpenMW/openmw/releases/tag/openmw-0.52.0), or the experimental performance fork from [here](https://www.nexusmods.com/morrowind/mods/61383).
 
 **4.** Download and overwrite this file into the OpenMW 0.52 folder -
 
