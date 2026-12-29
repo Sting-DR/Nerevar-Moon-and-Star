@@ -74,7 +74,7 @@ This is different from the cyan/green screen issue which is addressed below.
 | Faction Requirements | Faction Favored Skills and Attributes have been changed, check the mod-page to find the new joining requirements | Better Faction Favored Skills and Attributes |
 | Summoned Creatures: Soul Trap | Summoned Creatures cannot be soul trapped | Friendlier Fire |
 | Summoned Creatures: Obedience | Summoned Creatures may act disobedient depending on enemy level | Disobedient Summons |
-| Hidden Traps | All traps are hidden initially, use related spells or try using a probe on a lock to have a chance of revealing the trap | Hidden Traps |
+| Hidden Traps | All traps are hidden initially, try using a probe to have a chance of revealing the trap | Hidden Traps |
 | Lock Breaking | All locks are breakable by hitting them if you have enough strength | Brute Force |
 | NPC Behavior | Harsh weather will make wandering NPCs go to their homes / taverns or kind of disappear for the duration of the weather. | Lua NPC Schedule |
 | Owned Books | NPCs no longer allow you to read owned books for free. Either befriend them (80 disposition), or sneak to read the book illegally | Shelf Control |
