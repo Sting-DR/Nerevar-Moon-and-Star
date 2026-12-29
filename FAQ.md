@@ -72,6 +72,7 @@ This is different from the cyan/green screen issue which is addressed below.
 | Game Difficulty | Game Difficulty can be adjusted using the script settings in-game | Harder Better Faster Stronger (HBFS) |
 | Survival Mechanics | Several immersive survival mechanics added to the game. All of them can be disabled or tweaked using the script settings if needed in Sun's Dusk: Primary Needs | Sun's Dusk |
 | Faction Requirements | Faction Favored Skills and Attributes have been changed, check the mod-page to find the new joining requirements | Better Faction Favored Skills and Attributes |
+| Armor Affects Cast Chance | Wearing armor now affects your chance of casting spells, reaching 50 in the respective armor skill removes this penalty | Armor Affects Magic |
 | Summoned Creatures: Soul Trap | Summoned Creatures cannot be soul trapped | Friendlier Fire |
 | Summoned Creatures: Obedience | Summoned Creatures may act disobedient depending on enemy level | Disobedient Summons |
 | Hidden Traps | All traps are hidden initially, try using a probe to have a chance of revealing the trap | Hidden Traps |
