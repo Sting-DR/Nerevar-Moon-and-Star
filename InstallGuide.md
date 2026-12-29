@@ -27,9 +27,7 @@
 
 **P.S. To play the game make sure to launch the game through Openmw.exe and not Openmw-launcher.exe in MO2, the launcher should only be used for step 9.**
 
-**10.** Error message saying openmw has frozen is nothing to worry about, this is common when using big modlists. Everything should load up properly within a minute or two after launching oppenmw.
-
-**11.** You are now free to play the game however without reading the **[FAQ](https://github.com/Sting-DR/Nerevar-Moon-and-Star/blob/main/FAQ.md)** you will be confused by a lot of the added features and fixes for known problems you might be having.   
+**10.** You are now free to play the game however without reading the **[FAQ](https://github.com/Sting-DR/Nerevar-Moon-and-Star/blob/main/FAQ.md)** you will be confused by a lot of the added features and fixes for known problems you might be having.   
 
 ---
 **If you need help with performance optimization visit this [page](https://github.com/Sting-DR/Nerevar-Moon-and-Star/blob/main/PerformanceOptimization.md)**.
