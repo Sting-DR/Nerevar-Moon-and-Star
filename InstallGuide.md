@@ -10,7 +10,7 @@
 
 ---
 
-* *[OpenMW PBR 0.52 Shader Replacements](https://www.nexusmods.com/morrowind/mods/59113?tab=files&file_id=1000064688)
+* *[OpenMW PBR 0.52 Shader Replacements](https://www.nexusmods.com/morrowind/mods/58569?tab=files)
  (copy the two folders from the archive to inside "OpenMW 0.52.0\resources"), if copied correctly it should ask to overwrite existing files, click yes.*  
 
 ---
