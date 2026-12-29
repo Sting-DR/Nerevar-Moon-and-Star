@@ -89,7 +89,7 @@ This is different from the cyan/green screen issue which is addressed below.
 ### Misaligned HUD / Transparent box on screen:  
 
 If you are playing with any resolution other than 1080p you'll likely come across some of the HUD elements spread out weirdly on your screen.  
-They can be easily adjusted through messing with the following script settings -  
+They can be easily adjusted by unlocking their position and dragging them around to your liking through the in-game script settings for the following mods -  
 - OpenHUD Rerework
 - TimeHUD
 - Sun's Dusk: UI (can be dragged around when the game is paused)
