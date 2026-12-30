@@ -60,6 +60,7 @@ This is different from the cyan/green screen issue which is addressed below.
 | Shift + 1/2/3 | Switch the active quick-select hotbar | QuickSelect Ultimate |
 | Shift + F | Dispose of a body while looking at its inventory | Quickloot |
 | Shift + R | Open the vanilla looting window while looking at a container | Quickloot |
+| Shift + Right-click | Open inventory without the character swirl animation | Inventory Extender |
 | Shift + Space | Pick up a book instead of reading it (may break a few quest scripts) | Book Pickup |
 | Hold R | Bring up spell wheel | Handy Stylish Quick Access Wheels |
 | Hold F | Bring up weapon wheel | Handy Stylish Quick Access Wheels |
