@@ -45,6 +45,7 @@ This is different from the cyan/green screen issue which is addressed below.
 | Right-Click | Right click anywhere on screen while in a menu to immediately exit it | Click To Close Menu (CTCM) |
 | U | Toggle Photo Mode | Photo Mode for OpenMW |
 | Shift | Hold to sprint/walk fast | Slim Sprinting |
+| E | Allows you to climb over various surfaces, only works when a visual indicator appears below the crosshair | Simple Climbing |
 | N | Undress or dress back up instantly, helpful for taking baths | Devilish Dress Undress Hotkey |
 | V | Equip any Light sources you have | LightHotkey |
 | X | Toggle status bars lock for target while you're looking at them | Enemy Plate |
