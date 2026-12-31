@@ -42,7 +42,6 @@ This is different from the cyan/green screen issue which is addressed below.
 ### New keybinds for added actions:  
 | Key | Action | Mod |
 |---|---|---|
-| Right-Click | Right click anywhere on screen while in a menu to immediately exit it | Click To Close Menu (CTCM) |
 | U | Toggle Photo Mode | Photo Mode for OpenMW |
 | Shift | Hold to sprint/walk fast | Slim Sprinting |
 | E | Allows you to climb over various surfaces, only works when a visual indicator appears below the crosshair | Simple Climbing |
