@@ -17,21 +17,21 @@
     "links": {
       "image": "https://raw.githubusercontent.com/Sting-DR/Nerevar-Moon-and-Star/main/NEMAS_thumb.png",
       "readme": "https://github.com/Sting-DR/Nerevar-Moon-and-Star",
-      "download": "https://authored-files.wabbajack.org/Nerevar-Moon-and-Star_(NEMAS)_5.1.5.wabbajack_24164065-2ddd-47ea-b352-766dae4c3117",
+      "download": "https://authored-files.wabbajack.org/Nerevar-Moon-and-Star_(NEMAS)_5.2.wabbajack_dedc1916-4a99-48ce-a765-571d48a277b0",
       "machineURL": "NerevarMoonAndStar",
       "discordURL": "https://discord.gg/nASA3evJSX",
       "websiteURL": "https://www.nexusmods.com/morrowind/mods/58569"
     },
     "download_metadata": {
-      "Hash": "igaj0HpkyMw=",
-      "Size": 70571691,
-      "NumberOfArchives": 2014,
-      "SizeOfArchives": 63461990533,
-      "NumberOfInstalledFiles": 208384,
-      "SizeOfInstalledFiles": 104987944134,
-      "TotalSize": 168449934667
+      "Hash": "cKwCK15jSpA=",
+      "Size": 42039087,
+      "NumberOfArchives": 2006,
+      "SizeOfArchives": 61544822368,
+      "NumberOfInstalledFiles": 207590,
+      "SizeOfInstalledFiles": 103545246466,
+      "TotalSize": 165090068834
     },
-    "version": "5.1.5"
+    "version": "5.2"
   }
 ]
 
