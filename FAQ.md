@@ -97,4 +97,6 @@ They can be easily adjusted by unlocking their position and dragging them around
 - Sun's Dusk: UI (can be dragged around when the game is paused)
 - Best Friends Forever: HUD (follower HUD that only appears when you have a companion in your party)
 
+for HUD customization adjust the above mod settings to your liking plus OpenHUD Enemy Plate for target 
+HUD display.
  ---
