@@ -46,7 +46,7 @@ This is different from the cyan/green screen issue which is addressed below.
 | Shift | Hold to sprint/walk fast | [Slim Sprinting](https://www.nexusmods.com/morrowind/mods/61214) |
 | E | Allows you to climb over various surfaces, only works when a visual indicator appears below the crosshair | [Simple Climbing](https://www.nexusmods.com/morrowind/mods/61066) |
 | N | Undress or dress back up instantly, helpful for taking baths | [Devilish Dress Undress Hotkey](https://www.nexusmods.com/morrowind/mods/57941) |
-| V | Equip any Light sources you have | [LightHotkey](https://www.nexusmods.com/morrowind/mods/51981) |
+| V | Equip any Light sources you have | [LightHotkey](https://www.nexusmods.com/morrowind/mods/60740) |
 | X | Toggle status bars lock for target while you're looking at them | [Enemy Plate](https://www.nexusmods.com/morrowind/mods/61255) |
 | C | Command followers depending on what you are looking at | [Follower Commands](https://www.nexusmods.com/morrowind/mods/58818) |
 | R | While hovering over an item in your inventory, equip/use it | [Inventory Extender](https://www.nexusmods.com/morrowind/mods/59205) |
